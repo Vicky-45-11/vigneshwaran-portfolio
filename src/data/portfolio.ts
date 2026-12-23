@@ -121,6 +121,7 @@ export const personal = {
   location: 'Chennai, India',
   github: 'https://github.com/Vicky-45-11',
   githubHandle: 'Vicky-45-11',
+  linkedin: 'https://www.linkedin.com/in/vigneshwaran-s-273a0a26b/',
 } as const;
 
 export const navLinks: NavLink[] = [
