@@ -1,6 +1,7 @@
 import { ArrowUp } from 'lucide-react';
 import { navLinks, personal } from '../../data/portfolio';
 import { GithubIcon } from '../icons/GithubIcon';
+import { LinkedinIcon } from '../icons/LinkedinIcon';
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -39,6 +40,15 @@ export function Footer() {
               aria-label="GitHub profile (opens in a new tab)"
             >
               <GithubIcon size={18} />
+            </a>
+            <a
+              href={personal.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mc-btn flex h-11 w-11 items-center justify-center"
+              aria-label="LinkedIn profile (opens in a new tab)"
+            >
+              <LinkedinIcon size={18} />
             </a>
             <a
               href="#hero"
