@@ -57,7 +57,8 @@ export type ProjectVisual =
   | 'geoverse'
   | 'civiclens-ai'
   | 'murmur-voice-site'
-  | 'secondlife-ai';
+  | 'secondlife-ai'
+  | 'placement-portal';
 
 export interface Project {
   id: string;
@@ -323,6 +324,18 @@ export const projects: Project[] = [
     technologies: ['Three.js', 'TypeScript'],
     visual: 'secondlife-ai',
     sourceUrl: 'https://github.com/Vicky-45-11/secondlife-ai',
+  },
+  {
+    id: 'placement-portal',
+    number: '08',
+    title: 'PLACEMENT PORTAL',
+    category: 'Full-Stack / Database',
+    description:
+      'A college placement management system where students apply to drives, companies track candidates and admins manage placements, with role-based dashboards and a hiring board.',
+    technologies: ['Java', 'Servlets', 'JSP', 'JDBC', 'MySQL'],
+    visual: 'placement-portal',
+    sourceUrl: 'https://github.com/Vicky-45-11/placement-portal',
+    liveUrl: 'https://vicky-placement-portal.up.railway.app',
   },
 ];
 

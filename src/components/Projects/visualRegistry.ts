@@ -7,6 +7,7 @@ import { GeoVerseVisual } from './visuals/GeoVerseVisual';
 import { CivicReportVisual } from './visuals/CivicReportVisual';
 import { VoiceDictationVisual } from './visuals/VoiceDictationVisual';
 import { NextLifeVisual } from './visuals/NextLifeVisual';
+import { HiringBoardVisual } from './visuals/HiringBoardVisual';
 
 export const VISUALS: Record<ProjectVisual, { Component: ComponentType; caption: string }> = {
   'ai-text-detector': {
@@ -36,5 +37,8 @@ export const VISUALS: Record<ProjectVisual, { Component: ComponentType; caption:
   'secondlife-ai': {
     Component: NextLifeVisual,
     caption: 'Illustration of a device and five next-life routes: repair, reuse, refurbish, donate and recycle.',
+  },  'placement-portal': {
+    Component: HiringBoardVisual,
+    caption: 'Illustration of applications moving across a hiring board from applied to offer, using sample data.',
   },
 };
