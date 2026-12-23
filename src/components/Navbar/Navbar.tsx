@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-motion';
-import { CloudLightning, CloudRain, CloudSun, Menu, Moon, Snowflake, Sun, Volume2, VolumeX, X } from 'lucide-react';
+import { CloudLightning, CloudRain, CloudSun, Download, Menu, Moon, Snowflake, Sun, Volume2, VolumeX, X } from 'lucide-react';
 import { useGame, type Weather } from '../World/gameContext';
 import { EASE_EDITORIAL } from '../animations/easing';
 import { navLinks, personal } from '../../data/portfolio';
@@ -139,6 +139,13 @@ export function Navbar({ activeSection, ready }: NavbarProps) {
               );
             })}
           </ul>
+          <a
+            href="/Vigneshwaran_S_Resume.pdf"
+            download
+            className="mc-btn hidden h-10 items-center gap-2 px-3 text-sm lg:inline-flex"
+          >
+            <Download size={16} aria-hidden="true" /> RESUME
+          </a>
           <WorldControls />
           </div>
 
@@ -187,7 +194,15 @@ export function Navbar({ activeSection, ready }: NavbarProps) {
                 </motion.li>
               ))}
             </ul>
-            <div className="mt-8">
+            <a
+              href="/Vigneshwaran_S_Resume.pdf"
+              download
+              onClick={() => setMenuOpen(false)}
+              className="mc-btn mt-8 inline-flex h-12 items-center justify-center gap-2 px-5 text-lg"
+            >
+              <Download size={18} aria-hidden="true" /> DOWNLOAD RESUME
+            </a>
+            <div className="mt-6">
               <WorldControls />
             </div>
             <div className="mt-auto flex flex-col gap-3 text-sm text-mist-muted">

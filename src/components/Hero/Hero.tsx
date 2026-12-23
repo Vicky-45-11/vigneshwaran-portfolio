@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown } from 'lucide-react';
+import { ArrowDown, Download } from 'lucide-react';
 import { EASE_EDITORIAL } from '../animations/easing';
 import { VaporType } from '../animations/VaporType';
 import { ContactButton } from '../ui/ContactButton';
@@ -107,7 +107,15 @@ export function Hero({ ready }: HeroProps) {
             </a>
             <span className="label-mono text-white [text-shadow:2px_2px_0_#000]">{personal.heroMeta}</span>
           </motion.div>
-          <motion.div {...enter(0.7, 24)}>
+          <motion.div {...enter(0.7, 24)} className="flex flex-wrap items-center gap-4">
+            <a
+              href="/Vigneshwaran_S_Resume.pdf"
+              download
+              className="mc-btn inline-flex min-h-12 items-center gap-3 px-6 py-3 text-lg"
+            >
+              <Download size={18} aria-hidden="true" />
+              <span>RESUME</span>
+            </a>
             <ContactButton />
           </motion.div>
         </div>
